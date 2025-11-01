@@ -16,6 +16,15 @@ A Model Context Protocol (MCP) server that provides Google Sheets integration. T
 
 ## Setup
 
+### Option 1: Using uv (recommended)
+
+1. **Install dependencies**:
+   ```bash
+   uv sync
+   ```
+
+### Option 2: Using pip
+
 1. **Create a virtual environment**:
    ```bash
    python -m venv .venv
@@ -27,14 +36,16 @@ A Model Context Protocol (MCP) server that provides Google Sheets integration. T
    pip install -r requirements.txt
    ```
 
-3. **Set up Google Sheets API**:
+### Google Sheets API Setup
+
+1. **Set up Google Sheets API**:
    - Create a Google Cloud Project
    - Enable the Google Sheets API
    - Create a Service Account
    - Download the service account credentials JSON file
    - Rename it to `credentials.json` and place it in the project root
 
-4. **Share your Google Sheet**:
+2. **Share your Google Sheet**:
    - Share your Google Sheet with the service account email address
    - Grant "Editor" permissions
 
