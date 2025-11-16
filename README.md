@@ -7,6 +7,7 @@ A Model Context Protocol (MCP) server that provides Google Sheets integration. T
 - **Read Sheet**: Read values from a Google Sheet range
 - **Write Sheet**: Write values to a specific Google Sheet range
 - **Append Sheet**: Append new rows to a Google Sheet
+- **Create plot** Create a plot from a dataset in a Google Sheet
 
 ## Prerequisites
 
